@@ -30,3 +30,5 @@ git@github.com:sexyfruehstueck/html-git-history-graph.git
     +-- package.json    
     +-- LICENSE
 
+// minor Text Ping
+
